@@ -14,7 +14,7 @@
     "Ziyi Ye",
     "Minghu Jiang"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008878.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on008878",
   "License": "CC0",
   "SourceDatasets": [
     {
@@ -22,5 +22,6 @@
       "URL": "https://openneuro.org/datasets/ds008878/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
