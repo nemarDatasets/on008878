@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chinese compound word priming EEG local review snapshot",
+  "description": "A local review snapshot of an EEG dataset on Chinese compound word priming, organized against the Table 3 inventory of an accompanying Scientific Data Data Descriptor. It provides native BrainVision recordings, retained behavioural rows, stimulus materials, and a harmonized derivative branch with trial-level linked EEG and behaviour (53,456 linked trials from 98 participant codes and 99 recordings). Quality-control reports and inventory corrections to an earlier manuscript audit are included.",
+  "methods_description": "Native BrainVision EEG recordings were paired with main-task behavioural logs. Derivatives use a 0.5-30 Hz filter with an average-mastoid reference, and epochs span -0.4 to 1.0 s with experiment-specific baselines. Artifact rejection uses a peak-to-peak threshold on a posterior ROI channel-averaged waveform, and inclusion flags are provided without deleting observations.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +12,28 @@
     "Ziyi Ye": {},
     "Minghu Jiang": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Chinese compound words"
+    },
+    {
+      "term": "priming"
+    },
+    {
+      "term": "psycholinguistics"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Language",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007802"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008878.v1.0.0",
@@ -28,12 +52,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "21.54 GB (632 files)"
   ],
   "formats": [
     ".DS_Store",
@@ -48,28 +72,6 @@
     ".txt",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "A local review snapshot of an EEG dataset on Chinese compound word priming, organized against the Table 3 inventory of an associated Scientific Data Data Descriptor. It provides native BrainVision recordings, behavioural trial data, stimulus materials, and harmonized derivatives (0.5-30 Hz, average-mastoid epochs) with trial-level EEG-behaviour linkage. Quality-control reports document retention, timing flags, and inventory corrections, including 98 participant codes, 99 recordings and 53,456 linked trials.",
-  "methods_description": "EEG was recorded in BrainVision format across several priming experiments. Harmonized derivatives were produced with a 0.5-30 Hz filter and average-mastoid reference, with epochs spanning -0.4 to 1.0 s and experiment-specific baselines. Artifact rejection used a posterior ROI peak-to-peak threshold on the channel-averaged waveform, and inclusion flags were retained rather than deleting trials. No measured electrode coordinates are available.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Chinese compound words"
-    },
-    {
-      "term": "priming"
-    },
-    {
-      "term": "psycholinguistics"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "visual word recognition"
-    }
   ],
   "source_hash": "d969a67781c3cd0835f2538d145539ebc9921ba88175850c5c824e104664c43e"
 }
