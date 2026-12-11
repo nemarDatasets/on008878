@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008878-blue)](https://doi.org/10.82901/nemar.on008878)
+
 # Chinese compound word EEG local review dataset
 
 This directory organizes the available native recordings against Table 3 of
