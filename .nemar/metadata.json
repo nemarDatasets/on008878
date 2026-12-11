@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chinese compound word priming EEG local review snapshot",
-  "description": "A local review snapshot of an EEG dataset on Chinese compound word priming, organized against the Table 3 inventory of an accompanying Scientific Data Data Descriptor. It provides native BrainVision recordings, retained behavioural rows, stimulus materials, and a harmonized derivative branch with trial-level linked EEG and behaviour (53,456 linked trials from 98 participant codes and 99 recordings). Quality-control reports and inventory corrections to an earlier manuscript audit are included.",
-  "methods_description": "Native BrainVision EEG recordings were paired with main-task behavioural logs. Derivatives use a 0.5-30 Hz filter with an average-mastoid reference, and epochs span -0.4 to 1.0 s with experiment-specific baselines. Artifact rejection uses a peak-to-peak threshold on a posterior ROI channel-averaged waveform, and inclusion flags are provided without deleting observations.",
+  "description": "Local review snapshot of an EEG dataset on Chinese compound word priming, comprising native BrainVision recordings from 99 recordings (98 participant codes) and linked trial-level behavioral data across multiple experiments. It provides harmonized derivatives (0.5-30 Hz filtered, average-mastoid referenced epochs from -0.4 to 1.0 s), trial-resolved EEG-behavior tables, and QC reports. The snapshot is organized against Table 3 of an accompanying Scientific Data descriptor and documents inventory corrections and known limitations.",
+  "methods_description": "Native BrainVision EEG was recorded during a main priming task with target and response markers retained. A code-defined derivative pipeline applied 0.5-30 Hz filtering and average-mastoid referencing, with epochs spanning -0.4 to 1.0 s and experiment-specific baselines. Artifact rejection used a peak-to-peak threshold on a posterior ROI channel-averaged waveform, with inclusion flags rather than deletion of trials. No measured electrode coordinates are available.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,15 +23,13 @@
       "term": "priming"
     },
     {
-      "term": "psycholinguistics"
-    },
-    {
       "term": "event-related potentials"
     },
     {
-      "term": "Language",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007802"
+      "term": "psycholinguistics"
+    },
+    {
+      "term": "reaction time"
     }
   ],
   "related_identifiers": [
@@ -71,7 +69,8 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "d969a67781c3cd0835f2538d145539ebc9921ba88175850c5c824e104664c43e"
+  "source_hash": "f603173be0b6788bd642c8a1f9aff6afcc24f3213f2375bb4a5ec7f0132c1c38"
 }
