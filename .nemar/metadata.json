@@ -1,30 +1,75 @@
 {
   "version": "2.0",
-  "dataset_id": "on008878",
-  "source": "openneuro",
-  "source_id": "ds008878",
+  "pipeline_stage": "validated",
   "title": "Chinese compound word priming EEG local review snapshot",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Yuling Wang": {},
     "Yunlong Huang": {},
     "Ziyi Ye": {},
     "Minghu Jiang": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008878.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008878",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008878",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.10.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".eeg",
+    ".json",
+    ".md",
+    ".npz",
+    ".png",
+    ".py",
+    ".svg",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A local review snapshot of an EEG dataset on Chinese compound word priming, organized against the Table 3 inventory of an associated Scientific Data Data Descriptor. It provides native BrainVision recordings, behavioural trial data, stimulus materials, and harmonized derivatives (0.5-30 Hz, average-mastoid epochs) with trial-level EEG-behaviour linkage. Quality-control reports document retention, timing flags, and inventory corrections, including 98 participant codes, 99 recordings and 53,456 linked trials.",
+  "methods_description": "EEG was recorded in BrainVision format across several priming experiments. Harmonized derivatives were produced with a 0.5-30 Hz filter and average-mastoid reference, with epochs spanning -0.4 to 1.0 s and experiment-specific baselines. Artifact rejection used a posterior ROI peak-to-peak threshold on the channel-averaged waveform, and inclusion flags were retained rather than deleting trials. No measured electrode coordinates are available.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Chinese compound words"
+    },
+    {
+      "term": "priming"
+    },
+    {
+      "term": "psycholinguistics"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "visual word recognition"
+    }
+  ],
+  "source_hash": "d969a67781c3cd0835f2538d145539ebc9921ba88175850c5c824e104664c43e"
 }
